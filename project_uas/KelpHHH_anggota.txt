@@ -1,0 +1,14 @@
+Kelompok: HHH
+Mata kuliah: Pemrosesan Bahasa Alami (UAS 2026/2027) - Kelas A
+Dataset: No. 8 - Indonesian Google Play Review (e-commerce app, Blibli)
+
+Anggota:
+1. Dani Setiawan / 240712771
+2. Isidorus Ambar Wicaksono / 240712775
+3. Johannes Calvin / 240712781
+
+Tautan:
+- Repository UAS: https://github.com/JCalv00/PROJECT_UAS_PBA_HHH
+- Repository UTS: https://github.com/JCalv00/PROJECT_UTS_PBA_HHH
+- Deployment Streamlit : http://localhost:8501/
+- Video demo: https://drive.google.com/drive/folders/1F-8NLiXMuBQ9yaNKABtHXlTA8y5q--9c?usp=sharing

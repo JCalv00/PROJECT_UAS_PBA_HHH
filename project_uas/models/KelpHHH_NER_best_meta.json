@@ -1,0 +1,19 @@
+{
+  "name": "CRF-rich+lex",
+  "c1": 0.5,
+  "c2": 0.5,
+  "max_iterations": 120,
+  "test_metrics": {
+    "P": 0.5612244897959183,
+    "R": 0.4896142433234421,
+    "F1": 0.5229793977812994
+  },
+  "per_type_test_f1": {
+    "PENGIRIMAN": 0.40579710144927533,
+    "LAYANAN_PELANGGAN": 0.5046728971962617,
+    "APLIKASI_PERFORMA": 0.23076923076923075,
+    "USABILITY": 0.6608695652173913,
+    "PEMBAYARAN": 0.3448275862068966,
+    "PROMO_HARGA": 0.6467661691542289
+  }
+}

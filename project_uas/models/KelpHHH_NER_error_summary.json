@@ -1,0 +1,67 @@
+{
+ "span_gold": 337,
+ "span_pred": 294,
+ "kategori": {
+  "correct": 165,
+  "boundary": 71,
+  "label": 1,
+  "boundary_label": 7,
+  "spurious": 50,
+  "missed": 99
+ },
+ "arah_boundary": {
+  "prediksi lebih pendek": 43,
+  "prediksi lebih panjang": 27,
+  "bergeser": 1
+ },
+ "per_tipe": {
+  "PENGIRIMAN": {
+   "correct": 14,
+   "boundary": 12,
+   "label": 0,
+   "boundary_label": 1,
+   "spurious": 3,
+   "missed": 11
+  },
+  "LAYANAN_PELANGGAN": {
+   "correct": 27,
+   "boundary": 13,
+   "label": 0,
+   "boundary_label": 1,
+   "spurious": 6,
+   "missed": 20
+  },
+  "APLIKASI_PERFORMA": {
+   "correct": 6,
+   "boundary": 6,
+   "label": 0,
+   "boundary_label": 1,
+   "spurious": 8,
+   "missed": 19
+  },
+  "USABILITY": {
+   "correct": 38,
+   "boundary": 13,
+   "label": 0,
+   "boundary_label": 3,
+   "spurious": 5,
+   "missed": 9
+  },
+  "PEMBAYARAN": {
+   "correct": 15,
+   "boundary": 16,
+   "label": 1,
+   "boundary_label": 0,
+   "spurious": 3,
+   "missed": 19
+  },
+  "PROMO_HARGA": {
+   "correct": 65,
+   "boundary": 11,
+   "label": 0,
+   "boundary_label": 1,
+   "spurious": 25,
+   "missed": 21
+  }
+ }
+}

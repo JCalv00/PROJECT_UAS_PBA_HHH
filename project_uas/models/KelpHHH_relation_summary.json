@@ -1,0 +1,27 @@
+{
+ "n_test": 152,
+ "prediksi": {
+  "konsisten": 73,
+  "sebagian: NER subset ML": 39,
+  "sebagian: NER superset ML": 12,
+  "sebagian: campuran": 8,
+  "kontradiktif": 6,
+  "NER kosong": 14
+ },
+ "gold": {
+  "konsisten": 147,
+  "sebagian: NER subset ML": 5,
+  "sebagian: NER superset ML": 0,
+  "sebagian: campuran": 0,
+  "kontradiktif": 0,
+  "NER kosong": 0
+ },
+ "f1_ml": {
+  "micro": 0.8161616161616162,
+  "macro": 0.7983748858280219
+ },
+ "f1_ner_derived": {
+  "micro": 0.8442437923250564,
+  "macro": 0.8100805466518848
+ }
+}

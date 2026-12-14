@@ -1,0 +1,6 @@
+rep,algo,strategi,C,tipe_skor,val_macroF1_default+atleast1,thr_terbaik,val_macroF1_tuned
+char,SVC,BR,0.3,margin,0.8321,-0.1,0.8509
+word+char,SVC,BR,0.3,margin,0.8268,-0.1,0.8338
+char,SVC,CC,0.3,margin,0.8193,-0.1,0.8328
+char,LR,BR,1.0,prob,0.8266,0.475,0.832
+word+char,SVC,CC,0.3,margin,0.8239,-0.05,0.8294
