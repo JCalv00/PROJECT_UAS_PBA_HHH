@@ -14,7 +14,7 @@ project_uas/
 |-- models/     KelpHHH_best_multilabel_model.joblib, KelpHHH_best_NER_model.joblib, + CSV/JSON hasil eksperimen
 |-- scripts/    make_splits.py (split + resolusi overlap), kelp_nlp.py (preprocessing, BIO, fitur, inference; dipakai notebook dan app)
 |-- streamlit/  KelpHHH_NLP_app.py
-|-- report/     KelpHHH_laporan_UAS.pdf   |-- code_pdf/ KelpHHH_code_export_UAS.pdf
+|-- report/     KelpHHH_laporan_UAS.pdf   |-- code_pdf/ KelpHHH_multilabel_modeling_code_export_UAS, KelpHHH_NER_modeling_code_export_UAS, KelpHHH_code_export_UAS.pdf
 `-- KelpHHH_anggota.txt, requirements.txt, README.md
 ```
 
